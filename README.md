@@ -13,13 +13,16 @@
   <img src="assets/stack/typescript.svg" alt="TypeScript">
   <img src="assets/stack/nestjs.svg" alt="NestJS">
   <img src="assets/stack/postgresql.svg" alt="PostgreSQL">
-  <img src="assets/stack/rabbitmq.svg" alt="RabbitMQ">
   <br>
+  <img src="assets/stack/rabbitmq.svg" alt="RabbitMQ">
   <img src="assets/stack/redis.svg" alt="Redis">
   <img src="assets/stack/docker.svg" alt="Docker">
   <img src="assets/stack/kubernetes.svg" alt="Kubernetes">
+  <br>
   <img src="assets/stack/prometheus.svg" alt="Prometheus">
   <img src="assets/stack/grafana.svg" alt="Grafana">
+  <img src="assets/stack/kibana.svg" alt="Kibana">
+  <img src="assets/stack/opentelemetry.svg" alt="OpenTelemetry">
 </p>
 
 <p align="center">
