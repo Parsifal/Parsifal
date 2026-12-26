@@ -17,46 +17,54 @@ const query = `
     }
   }`;
 
-const login = process.env.GITHUB_REPOSITORY_OWNER || 'Parsifal';
-const repos = [];
+const { GH_TOKEN, GITHUB_REPOSITORY_OWNER: login = 'Parsifal' } = process.env;
+if (!GH_TOKEN) throw new Error('GH_TOKEN is required');
+
+const bytes = new Map();
+let repoCount = 0;
+let stars = 0;
 let after, contributions;
 do {
   const response = await fetch('https://api.github.com/graphql', {
     method: 'POST',
-    headers: { Authorization: `Bearer ${process.env.GH_TOKEN}`, 'Content-Type': 'application/json' },
+    headers: { Authorization: `Bearer ${GH_TOKEN}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({ query, variables: { login, after } }),
   });
   if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
   const { data, errors } = await response.json();
   if (errors?.length) throw new Error(errors.map(error => error.message).join('\n'));
+  if (!data?.user) throw new Error(`GitHub user ${login} was not found`);
+
   const { contributionsCollection, repositories } = data.user;
   contributions = contributionsCollection.contributionCalendar.totalContributions;
-  repos.push(...repositories.nodes);
+  repoCount += repositories.nodes.length;
+  for (const repo of repositories.nodes) {
+    stars += repo.stargazerCount;
+    if (repo.name.toLowerCase() === login.toLowerCase()) continue;
+    for (const { node, size } of repo.languages.edges) {
+      if (size > 0) bytes.set(node.name, (bytes.get(node.name) ?? 0) + size);
+    }
+  }
   after = repositories.pageInfo.hasNextPage ? repositories.pageInfo.endCursor : null;
 } while (after);
 
-const stars = repos.reduce((sum, repo) => sum + repo.stargazerCount, 0);
-const bytes = new Map();
-for (const repo of repos) {
-  if (repo.name === login) continue; // Exclude this profile's own automation.
-  for (const { node, size } of repo.languages.edges) {
-    bytes.set(node.name, (bytes.get(node.name) || 0) + size);
-  }
-}
 const languages = [...bytes].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
 const sumBytes = entries => entries.reduce((sum, [, size]) => sum + size, 0);
 const total = sumBytes(languages);
-if (languages.length > 4) languages.push(['Other', sumBytes(languages.splice(3))]);
+if (languages.length > 4) {
+  const rest = languages.splice(3);
+  languages.push(['Other', sumBytes(rest)]);
+}
 
 const colors = ['#54e2cd', '#ff8c92', '#ffd082', '#bba2ff'];
 const metrics = [
   [contributions, 'Contributions · 1y'],
-  [repos.length, 'Public repos'],
+  [repoCount, 'Public repos'],
   [stars, 'Stars earned'],
 ];
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
 
-async function render(mobile) {
+function render(mobile) {
   const width = mobile ? 360 : 680;
   const height = mobile ? 156 : 166;
   const margin = mobile ? 12 : 20;
@@ -91,8 +99,8 @@ async function render(mobile) {
     );
   });
   svg.push('  </g>', '</svg>', '');
-  await writeFile(mobile ? 'assets/github-mobile.svg' : 'assets/github.svg', svg.join('\n'));
+  return svg.join('\n');
 }
 
-await render(false);
-await render(true);
+await writeFile('assets/github.svg', render(false));
+await writeFile('assets/github-mobile.svg', render(true));
