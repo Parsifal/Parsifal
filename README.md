@@ -1,13 +1,32 @@
-# Hi 👋 My name is Andrey
+![A surfer riding a wave off the coast of Bali at sunset](assets/bali.webp)
 
-Node.js Developer & Staff Backend Engineer
+<h2 align="center">Andrey Kuranov · Software&nbsp;Engineer</h2>
 
-- 🌍 I'm now based in Bali, Indonesia
-- ✉️ You can contact me at [hi@parsifal.dev](mailto:hi@parsifal.dev)
-- 🧠 I'm currently learning system design
-- 👥 I'm looking to collaborate on iGaming
-- 💬 Ask me about Node.js
+<p align="center">
+  <a href="https://parsifal.dev/">parsifal.dev</a> &nbsp;·&nbsp;
+  <a href="mailto:hi@parsifal.dev">hi@parsifal.dev</a> &nbsp;·&nbsp;
+  <a href="https://parsifal.dev/cv/">CV</a>
+</p>
 
-<div align="center">
-  <img src="https://giffiles.alphacoders.com/351/35157.gif" alt="img" />
-</div>
+<p align="center">
+  <img src="assets/stack/nodedotjs.svg" alt="Node.js">
+  <img src="assets/stack/typescript.svg" alt="TypeScript">
+  <img src="assets/stack/nestjs.svg" alt="NestJS">
+  <img src="assets/stack/postgresql.svg" alt="PostgreSQL">
+  <img src="assets/stack/rabbitmq.svg" alt="RabbitMQ">
+  <br>
+  <img src="assets/stack/redis.svg" alt="Redis">
+  <img src="assets/stack/docker.svg" alt="Docker">
+  <img src="assets/stack/kubernetes.svg" alt="Kubernetes">
+  <img src="assets/stack/prometheus.svg" alt="Prometheus">
+  <img src="assets/stack/grafana.svg" alt="Grafana">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Parsifal?tab=repositories">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/github-mobile.svg">
+      <img src="assets/github.svg" width="680" alt="GitHub contributions over the past year, public repositories, stars and language usage">
+    </picture>
+  </a>
+</p>

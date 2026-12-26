@@ -1,0 +1,35 @@
+name: Refresh GitHub stats
+
+on:
+  schedule:
+    - cron: '23 21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/profile.mjs
+      - .github/workflows/profile.yml
+
+permissions:
+  contents: write
+
+concurrency: profile-stats
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Render public profile statistics
+        run: node .github/profile.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Save changed statistics
+        run: |
+          git add assets/github.svg assets/github-mobile.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh GitHub stats'
+          git push
