@@ -1,35 +1,8 @@
-![A surfer riding a wave off the coast of Bali at sunset](assets/bali.webp)
+![Andrey Kuranov (Parsifal), Senior Software Engineer](assets/banner.svg)
 
-<h2 align="center">Andrey Kuranov · Software&nbsp;Engineer</h2>
+I build payment services and event pipelines with **TypeScript**, **Node.js**, PostgreSQL and Kafka.
+I also study application security, malware analysis and reverse engineering.
 
-<p align="center">
-  <a href="https://parsifal.dev/">parsifal.dev</a> &nbsp;·&nbsp;
-  <a href="mailto:hi@parsifal.dev">hi@parsifal.dev</a> &nbsp;·&nbsp;
-  <a href="https://parsifal.dev/cv/">CV</a>
-</p>
+Based in Bali, Indonesia (UTC+8). Open to remote work or relocation.
 
-<p align="center">
-  <img src="assets/stack/nodedotjs.svg" alt="Node.js">
-  <img src="assets/stack/typescript.svg" alt="TypeScript">
-  <img src="assets/stack/nestjs.svg" alt="NestJS">
-  <img src="assets/stack/postgresql.svg" alt="PostgreSQL">
-  <br>
-  <img src="assets/stack/rabbitmq.svg" alt="RabbitMQ">
-  <img src="assets/stack/redis.svg" alt="Redis">
-  <img src="assets/stack/docker.svg" alt="Docker">
-  <img src="assets/stack/kubernetes.svg" alt="Kubernetes">
-  <br>
-  <img src="assets/stack/prometheus.svg" alt="Prometheus">
-  <img src="assets/stack/grafana.svg" alt="Grafana">
-  <img src="assets/stack/kibana.svg" alt="Kibana">
-  <img src="assets/stack/opentelemetry.svg" alt="OpenTelemetry">
-</p>
-
-<p align="center">
-  <a href="https://github.com/Parsifal?tab=repositories">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/github-mobile.svg">
-      <img src="assets/github.svg" width="680" alt="GitHub contributions over the past year, public repositories, stars and language usage">
-    </picture>
-  </a>
-</p>
+[parsifal.dev](https://parsifal.dev/) · [CV (PDF)](https://parsifal.dev/andrey-kuranov.pdf) · [hi@parsifal.dev](mailto:hi@parsifal.dev) · [Telegram](https://t.me/parsifal_dev) · [LinkedIn](https://www.linkedin.com/in/parsifal-dev)
