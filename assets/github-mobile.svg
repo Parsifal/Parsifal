@@ -2,19 +2,19 @@
   <title>GitHub activity and language shares by code size across original public projects</title>
   <rect width="360" height="156" rx="12" fill="#191c39"/>
   <g font-family="Arial, sans-serif" text-anchor="middle" fill="#f3f4ff">
-    <text x="60" y="34" font-size="26" font-weight="bold" fill="#54e2cd">64</text>
+    <text x="60" y="34" font-size="26" font-weight="bold" fill="#54e2cd">111</text>
     <text x="60" y="56" font-size="13">Contributions · 1y</text>
     <text x="180" y="34" font-size="26" font-weight="bold" fill="#ff8c92">7</text>
     <text x="180" y="56" font-size="13">Public repos</text>
     <text x="300" y="34" font-size="26" font-weight="bold" fill="#ffd082">4</text>
     <text x="300" y="56" font-size="13">Stars earned</text>
-    <rect x="12" y="74" width="157" height="10" fill="#54e2cd"/>
-    <text x="96" y="108" font-size="15" fill="#54e2cd">HTML 46.8%</text>
-    <rect x="169" y="74" width="82" height="10" fill="#ff8c92"/>
-    <text x="264" y="108" font-size="15" fill="#ff8c92">CSS 24.3%</text>
-    <rect x="251" y="74" width="56" height="10" fill="#ffd082"/>
-    <text x="96" y="135" font-size="15" fill="#ffd082">TypeScript 16.8%</text>
-    <rect x="307" y="74" width="41" height="10" fill="#bba2ff"/>
-    <text x="264" y="135" font-size="15" fill="#bba2ff">Other 12.1%</text>
+    <rect x="12" y="74" width="120" height="10" fill="#54e2cd"/>
+    <text x="96" y="108" font-size="15" fill="#54e2cd">HTML 35.8%</text>
+    <rect x="132" y="74" width="84" height="10" fill="#ff8c92"/>
+    <text x="264" y="108" font-size="15" fill="#ff8c92">TypeScript 24.9%</text>
+    <rect x="216" y="74" width="64" height="10" fill="#ffd082"/>
+    <text x="96" y="135" font-size="15" fill="#ffd082">CSS 19.1%</text>
+    <rect x="280" y="74" width="68" height="10" fill="#bba2ff"/>
+    <text x="264" y="135" font-size="15" fill="#bba2ff">Other 20.2%</text>
   </g>
 </svg>
