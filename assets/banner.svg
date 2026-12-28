@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="372" viewBox="0 0 1200 372" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="372" viewBox="0 0 1200 372" role="img" aria-labelledby="title"
+    font-family="'Liberation Mono', 'Courier New', monospace">
   <title id="title">Andrey Kuranov (Parsifal) — Senior Software Engineer</title>
   <defs>
     <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="330" y1="385" x2="850" y2="180">
@@ -10,16 +11,14 @@
     </pattern>
   </defs>
   <rect width="1200" height="372" rx="18" fill="#f9f8ff" />
-  <g fill="#6034df" font-family="'Liberation Mono', 'Courier New', monospace">
-    <g transform="translate(61 56)">
-      <path d="M10 4h20l7 7-3 12-8 6H15l2-8h7l2-2 1-4-3-3H8zM7 16h9l-5 20H2z" />
-    </g>
+  <g fill="#6034df">
+    <path transform="translate(61 56)" d="M10 4h20l7 7-3 12-8 6H15l2-8h7l2-2 1-4-3-3H8zM7 16h9l-5 20H2z" />
     <text x="113" y="86" font-size="29" font-weight="bold" letter-spacing="-1.4">Parsifal</text>
     <text x="58" y="211" fill="#151320" font-family="Inter, Arial, sans-serif" font-size="80" font-weight="bold" letter-spacing="-4.5">Andrey Kuranov</text>
     <text x="62" y="277" font-size="38" letter-spacing="-1.6">&gt; Senior Software Engineer_</text>
   </g>
   <circle cx="1014" cy="160" r="127" fill="url(#lines)" />
-  <g transform="translate(787 5) scale(.288)" fill="url(#ink)" font-family="'Liberation Mono', 'Courier New', monospace" font-size="20" font-weight="bold" text-rendering="geometricPrecision" stroke="url(#ink)" stroke-width="0.9">
+  <g transform="translate(787 5) scale(.288)" fill="url(#ink)" font-size="20" font-weight="bold" text-rendering="geometricPrecision" stroke="url(#ink)" stroke-width=".9">
     <text x="696" y="47" textLength="120" lengthAdjust="spacingAndGlyphs">:)J??]=[z-</text>
     <text x="564" y="63" textLength="300" lengthAdjust="spacingAndGlyphs">/   -=:z3E8@MW#MWM#H76Y)+</text>
     <text x="600" y="79" textLength="288" lengthAdjust="spacingAndGlyphs">/;JNW8N@@MM%%WM@@%94{{[-</text>
