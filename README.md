@@ -1,9 +1,7 @@
 [![Andrey Kuranov (Parsifal) — Software Engineer · Cybersecurity](assets/banner.svg)](https://parsifal.dev/)
 
-I build backend systems with **Node.js** and **TypeScript**. In industrial automation, I wrote software to control freeze-dryers over WebSockets. In iGaming, I led backend design, sped up payment APIs and moved event processing to RabbitMQ.
+I build high-volume payment services with **Node.js** and **TypeScript**. I led backend design for an iGaming platform and reduced payment API latency with Redis and batched queries.
 
-I mentor developers through code reviews and design discussions. My independent studies focus on application security, malware analysis and reverse engineering.
+I study application security, malware analysis and reverse engineering in my own time.
 
-Open to remote work or relocation.
-
-[CV (PDF)](https://parsifal.dev/andrey-kuranov.pdf) · [hi@parsifal.dev](mailto:hi@parsifal.dev)
+Open to remote work or relocation · [CV (PDF)](https://parsifal.dev/andrey-kuranov.pdf) · [hi@parsifal.dev](mailto:hi@parsifal.dev)
