@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="372" viewBox="0 0 1200 372" role="img" aria-labelledby="title"
     font-family="'Liberation Mono', 'Courier New', monospace">
-  <title id="title">Andrey Kuranov (Parsifal) — Senior Software Engineer</title>
+  <title id="title">Andrey Kuranov (Parsifal) — Software Engineer · Cybersecurity</title>
   <defs>
     <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="330" y1="385" x2="850" y2="180">
       <stop stop-color="#6034df" />
@@ -10,12 +10,12 @@
       <path stroke="#6034df" stroke-opacity=".22" d="M0 .5h4" />
     </pattern>
   </defs>
-  <rect width="1200" height="372" rx="18" fill="#f9f8ff" />
+  <rect width="1200" height="372" rx="16" fill="#faf9ff" />
   <g fill="#6034df">
     <path transform="translate(61 56)" d="M10 4h20l7 7-3 12-8 6H15l2-8h7l2-2 1-4-3-3H8zM7 16h9l-5 20H2z" />
-    <text x="113" y="86" font-size="29" font-weight="bold" letter-spacing="-1.4">Parsifal</text>
-    <text x="58" y="211" fill="#151320" font-family="Inter, Arial, sans-serif" font-size="80" font-weight="bold" letter-spacing="-4.5">Andrey Kuranov</text>
-    <text x="62" y="277" font-size="38" letter-spacing="-1.6">&gt; Senior Software Engineer_</text>
+    <text x="111" y="86" font-size="30" font-weight="bold" letter-spacing="-1.5">parsifal.dev</text>
+    <text x="55" y="212" fill="#151320" font-size="84" font-weight="bold" letter-spacing="-5">Andrey Kuranov</text>
+    <text x="59" y="278" font-size="36" font-style="italic" letter-spacing="-1.4">Software Engineer · Cybersecurity</text>
   </g>
   <circle cx="1014" cy="160" r="127" fill="url(#lines)" />
   <g transform="translate(787 5) scale(.288)" fill="url(#ink)" font-size="20" font-weight="bold" text-rendering="geometricPrecision" stroke="url(#ink)" stroke-width=".9">
